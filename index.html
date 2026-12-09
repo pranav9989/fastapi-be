@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Employee CRUD Application</h1>
+
+        <!-- Create Employee -->
+        <div class="card">
+            <h2>Create Employee</h2>
+
+            <input type="number" id="create_id" placeholder="Employee ID">
+            <input type="text" id="create_name" placeholder="Employee Name">
+            <input type="number" id="create_age" placeholder="Age">
+            <input type="number" id="create_salary" placeholder="Salary">
+            <input type="text" id="create_designation" placeholder="Designation">
+
+            <button onclick="createEmployee()">Create</button>
+        </div>
+
+        <!-- Get Employee -->
+        <div class="card">
+            <h2>Get Employee By ID</h2>
+
+            <input type="number" id="search_id" placeholder="Employee ID">
+
+            <button onclick="getEmployee()">Search</button>
+
+            <pre id="employeeResult"></pre>
+        </div>
+
+        <!-- Update Employee -->
+        <div class="card">
+
+            <h2>Update Employee</h2>
+
+            <input type="number" id="update_id" placeholder="Employee ID">
+            <input type="text" id="update_name" placeholder="Employee Name">
+            <input type="number" id="update_age" placeholder="Age">
+            <input type="number" id="update_salary" placeholder="Salary">
+            <input type="text" id="update_designation" placeholder="Designation">
+
+            <button onclick="updateEmployee()">Update</button>
+
+        </div>
+
+        <!-- Delete Employee -->
+        <div class="card">
+
+            <h2>Delete Employee</h2>
+
+            <input type="number" id="delete_id" placeholder="Employee ID">
+
+            <button class="delete-btn" onclick="deleteEmployee()">Delete</button>
+
+        </div>
+
+        <!-- Employee List -->
+
+        <div class="card">
+
+            <h2>All Employees</h2>
+
+            <button onclick="getAllEmployees()">
+                Load Employees
+            </button>
+
+            <div id="employeesList">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
